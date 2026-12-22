@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { ArrowDownRight, ArrowUpRight, Menu, X, MessageCircle, Sparkles, Droplets, ShieldCheck, MapPin, Instagram, Facebook, Music2, ExternalLink, ShoppingBasket, Waves } from "lucide-react";
+import { AnimatePresence, motion } from "framer-motion";
+import { ArrowDownRight, ArrowUpRight, Menu, X, MessageCircle, Sparkles, Droplets, Instagram, Facebook, Music2, ExternalLink } from "lucide-react";
 
 const familyImage = "https://pbs.twimg.com/media/GhzLTZcWUAANcW3.jpg";
 const mascotImage = "/nada-social-preview.webp";
@@ -16,7 +16,6 @@ const stories = [
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [story, setStory] = useState(0);
-  const reduceMotion = useReducedMotion();
   return <main id="top">
     <div className="topline"><span className="live-dot" /> CLEAN MORE. SPEND LESS. <span className="topline-right">A LITTLE MORE NADA IN YOUR EVERYDAY</span></div>
     <header className="site-header">
