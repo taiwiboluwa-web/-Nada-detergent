@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://nada.com.ng"),
+  metadataBase: new URL("https://nada-nigeria.vercel.app"),
+  icons: { icon: "/nada-logo.svg" },
   title: {
     default: "Nada Nigeria | Clean More. Spend Less.",
     template: "%s | Nada Nigeria"
   },
-  description: "Discover Nada Nigeria and explore its household cleaning product range. Clean More. Spend Less.",
+  description: "Meet Nada Nigeria. Discover the brand, explore its cleaning range and connect with the team. Clean More. Spend Less.",
   openGraph: {
     title: "Nada Nigeria | Clean More. Spend Less.",
     description: "A cleaner home. A smarter choice.",
