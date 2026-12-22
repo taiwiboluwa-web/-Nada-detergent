@@ -3,7 +3,7 @@
 import { useState } from "react";
 import type { Variants } from "framer-motion";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { ArrowDownRight, ArrowRight, ArrowUpRight, Menu, X, MessageCircle, Sparkles, Droplets, ShieldCheck, MapPin, Instagram } from "lucide-react";
+import { ArrowDownRight, ArrowUpRight, Menu, X, MessageCircle, Sparkles, Droplets, ShieldCheck, MapPin, Instagram, Facebook, Music2, ExternalLink } from "lucide-react";
 
 const links = [
   ["Products", "#products"],
@@ -31,7 +31,7 @@ export default function Home() {
     <main>
       <div className="announcement"><span className="announcement-dot" /> A fresh perspective on everyday cleaning <span className="announcement-right">NADA NIGERIA · EST. BRAND STORY</span></div>
       <header className="site-header">
-        <a className="wordmark" href="#" aria-label="Nada Nigeria home"><span className="wordmark-symbol">N</span><span>NADA<span className="wordmark-period">.</span><small>NIGERIA</small></span></a>
+        <a className="wordmark" href="#" aria-label="Nada Nigeria home"><span className="brand-word">Nada</span><span className="brand-tagline">Clean More Spend Less</span></a>
         <nav className="desktop-nav" aria-label="Main navigation">{links.map(([label, href]) => <a key={label} href={href}>{label}</a>)}</nav>
         <a className="header-cta" href="#contact">Let’s talk <ArrowUpRight size={15} /></a>
         <button className="menu-toggle" aria-label={menuOpen ? "Close menu" : "Open menu"} onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</button>
@@ -81,9 +81,9 @@ export default function Home() {
 
       <section className="buy-section section-pad" id="where-to-buy"><div className="buy-copy"><div className="section-kicker light"><span>05</span> / FIND NADA</div><h2>Good things<br />are closer<br /><em>than you think.</em></h2><p>Looking for Nada products near you, or interested in stocking the range? Let’s point you in the right direction.</p><a className="button button-white" href="#contact">Find out where to buy <ArrowUpRight size={16} /></a></div><div className="buy-visual"><div className="buy-circle circle-a" /><div className="buy-circle circle-b" /><div className="buy-center">N<span>.</span></div><span className="buy-coordinate">YOUR NEXT CLEAN STARTS HERE.</span></div></section>
 
-      <section className="contact-section section-pad" id="contact"><div><div className="section-kicker"><span>06</span> / START A CONVERSATION</div><h2>Have a question?<br /><em>We’re all ears.</em></h2></div><div className="contact-right"><p>Product questions, retail enquiries or partnership ideas — reach out and let’s make something happen.</p><a className="contact-link" href="https://wa.me/?text=Hello%20Nada%20Nigeria%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noreferrer"><MessageCircle size={19} /> Start a WhatsApp conversation <ArrowUpRight size={18} /></a><a className="contact-link" href="https://www.instagram.com/" target="_blank" rel="noreferrer"><Instagram size={19} /> Follow the conversation <ArrowUpRight size={18} /></a></div></section>
+      <section className="contact-section section-pad" id="contact"><div><div className="section-kicker"><span>06</span> / START A CONVERSATION</div><h2>Have a question?<br /><em>We’re all ears.</em></h2></div><div className="contact-right"><p>Product questions, retail enquiries or partnership ideas — reach out and let’s make something happen.</p><a className="contact-link" href="https://wa.me/2349133337770?text=Hello%20Nada%20Nigeria%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noreferrer"><MessageCircle size={19} /> Chat with Nada on WhatsApp <ArrowUpRight size={18} /></a><a className="contact-link" href="https://www.instagram.com/nada.nigeria/" target="_blank" rel="noreferrer"><Instagram size={19} /> Instagram <ArrowUpRight size={18} /></a><a className="contact-link" href="https://www.tiktok.com/@nada.nigeria" target="_blank" rel="noreferrer"><Music2 size={19} /> TikTok <ArrowUpRight size={18} /></a><a className="contact-link" href="https://www.facebook.com/nadanigeria.co" target="_blank" rel="noreferrer"><Facebook size={19} /> Facebook <ArrowUpRight size={18} /></a><a className="contact-link" href="https://linktr.ee/nada.nigeria" target="_blank" rel="noreferrer"><ExternalLink size={19} /> All Nada links <ArrowUpRight size={18} /></a></div></section>
 
-      <footer className="footer"><a className="wordmark footer-mark" href="#"><span className="wordmark-symbol">N</span><span>NADA<span className="wordmark-period">.</span><small>NIGERIA</small></span></a><span className="footer-line">A CLEANER HOME. A SMARTER CHOICE.</span><span className="footer-copy">© {new Date().getFullYear()} NADA NIGERIA. BRAND EXPERIENCE CONCEPT.</span></footer>
+      <footer className="footer"><a className="wordmark footer-mark" href="#"><span className="brand-word">Nada</span><span className="brand-tagline">Clean More Spend Less</span></a><span className="footer-line">A CLEANER HOME. A SMARTER CHOICE.</span><span className="footer-copy">© {new Date().getFullYear()} NADA NIGERIA. NADA NIGERIA. CLEAN MORE. SPEND LESS.</span></footer>
     </main>
   );
 }
