@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import type { Variants } from "framer-motion";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ArrowDownRight, ArrowRight, ArrowUpRight, Menu, X, MessageCircle, Sparkles, Droplets, ShieldCheck, MapPin, Instagram } from "lucide-react";
 
@@ -11,9 +12,9 @@ const links = [
   ["Where to buy", "#where-to-buy"]
 ];
 
-const reveal = {
+const reveal: Variants = {
   hidden: { opacity: 0, y: 28 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] } }
+  visible: { opacity: 1, y: 0, transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] as const } }
 };
 
 export default function Home() {
