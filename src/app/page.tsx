@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowDownRight, ArrowUpRight, Menu, X, MessageCircle, Sparkles, Droplets, Instagram, Facebook, Music2, ExternalLink } from "lucide-react";
+import NadaShowcase from "@/components/showcase/NadaShowcase";
 
 const familyImage = "https://pbs.twimg.com/media/GhzLTZcWUAANcW3.jpg";
 const marketImage = "https://pbs.twimg.com/media/GjlKhJ3XoAAlVTJ.jpg";
@@ -39,6 +40,7 @@ export default function Home() {
       </div>
       <div className="hero-photo-wrap">
         <Image width={1200} height={900} className="hero-photo" src={familyImage} alt="Nada multipurpose cleaning soap in a bright family kitchen advertisement"/>
+        <NadaShowcase />
         <div className="photo-label"><span>THE NADA WAY</span><strong>Cleaning<br/>is fun.</strong><small>WITH NADA <Sparkles size={13}/></small></div>
         <div className="hero-sticker"><Image width={1200} height={900} src={mascotImage} alt="Nada mascot badge"/></div>
         <span className="photo-index">NADA NIGERIA / EVERYDAY CARE</span>

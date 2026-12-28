@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
-const siteUrl = "https://nada-detergent.vercel.app";
+const siteUrl = "https://nada-nigeria.vercel.app";
 const socialLinks = [
   "https://www.instagram.com/nada.nigeria/",
   "https://www.tiktok.com/@nada.nigeria",

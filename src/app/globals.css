@@ -13,3 +13,5 @@
 .header-logo{display:block;width:136px;height:auto;object-fit:contain}
 .product-note a{display:inline-flex;align-items:center;gap:6px;color:#fff;font-weight:800;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:680px){.header-logo{width:120px}}
+.nada-3d{position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .5s}.nada-3d canvas{display:block;width:100%;height:100%;touch-action:pan-y;cursor:grab}.nada-3d canvas:active{cursor:grabbing}.nada-3d.is-ready{opacity:1;pointer-events:auto}.nada-3d.is-ready~.hero-sticker{display:none}.photo-label,.hero-sticker,.photo-index{z-index:2}.photo-label,.photo-index{pointer-events:none}
+@media(max-width:680px){.nada-3d.is-ready~.photo-label{top:14px;bottom:auto;left:14px;padding:10px 12px}.nada-3d.is-ready~.photo-label strong{font-size:19px;margin:6px 0}.nada-3d.is-ready~.photo-index{display:none}}
