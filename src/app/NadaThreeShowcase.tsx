@@ -292,7 +292,7 @@ export default function NadaThreeShowcase() {
 
       const labelEdgeMaterial = new THREE.MeshStandardMaterial({ color: "#d8d0c4", roughness: 0.55 });
       for (const y of [-0.49, 0.45]) {
-        const edge = new THREE.Mesh(new BoxGeometry(0.98, 0.018, 0.018), labelEdgeMaterial);
+        const edge = new THREE.Mesh(new THREE.BoxGeometry(0.98, 0.018, 0.018), labelEdgeMaterial);
         edge.position.set(0, y, 0.53);
         product.add(edge);
       }
