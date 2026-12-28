@@ -275,14 +275,15 @@ export default function NadaThreeShowcase() {
         product.add(groove);
       }
 
+      const labelTexture = makeLabelTexture();
       const label = new THREE.Mesh(
         new THREE.PlaneGeometry(0.94, 0.92),
         new THREE.MeshStandardMaterial({
-          map: makeLabelTexture(),
+          map: labelTexture,
           roughness: 0.58,
           metalness: 0.01,
           emissive: "#ffffff",
-          emissiveMap: makeLabelTexture(),
+          emissiveMap: labelTexture,
           emissiveIntensity: 0.035
         })
       );
@@ -455,6 +456,7 @@ export default function NadaThreeShowcase() {
     } catch (error) {
       console.warn("Nada 3D showcase could not initialise; retaining the original campaign image.", error);
       stage.style.display = "none";
+      document.documentElement.classList.add("nada-3d-fallback");
       return () => {
         disposed = true;
         window.removeEventListener("scroll", onScroll);
