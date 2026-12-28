@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import "./nada-showcase.css";
+import NadaThreeShowcase from "./NadaThreeShowcase";
 
-const siteUrl = "https://nada-detergent.vercel.app";
+const siteUrl = "https://nada-nigeria.vercel.app";
 const socialLinks = [
   "https://www.instagram.com/nada.nigeria/",
   "https://www.tiktok.com/@nada.nigeria",
@@ -49,6 +51,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en-NG">
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
+        <NadaThreeShowcase />
         {children}
       </body>
     </html>
