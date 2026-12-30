@@ -7,7 +7,7 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: ["/api/"]
     },
-    sitemap: "https://nada-detergent.vercel.app/sitemap.xml",
-    host: "https://nada-detergent.vercel.app"
+    sitemap: "https://nada-nigeria.vercel.app/sitemap.xml",
+    host: "https://nada-nigeria.vercel.app"
   };
 }

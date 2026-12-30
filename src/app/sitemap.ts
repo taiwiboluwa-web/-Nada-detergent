@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
-      url: "https://nada-detergent.vercel.app/",
+      url: "https://nada-nigeria.vercel.app/",
       lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 1

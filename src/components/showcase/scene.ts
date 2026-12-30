@@ -93,7 +93,7 @@ function buildProduct(grain: THREE.Texture) {
   }
   lidGeometry.computeVertexNormals();
   group.add(new THREE.Mesh(lidGeometry, new THREE.MeshPhysicalMaterial({
-    color: "#d90f20", roughness: 0.3, clearcoat: 0.5, bumpMap: grain, bumpScale: 0.3
+    color: "#17449a", roughness: 0.3, clearcoat: 0.5, bumpMap: grain, bumpScale: 0.3
   })));
 
   const seam = new THREE.Mesh(

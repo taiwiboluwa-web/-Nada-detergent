@@ -77,33 +77,37 @@ export function terrazzoTexture() {
 /** Wrap-around label. The front panel sits at the horizontal centre. */
 export function labelTexture() {
   const { canvas, ctx } = canvas2d(2048, 340);
-  ctx.fillStyle = "#ed1728";
+  ctx.fillStyle = "#f7f6f1";
   ctx.fillRect(0, 0, 2048, 340);
-  ctx.fillStyle = "#f7d947";
-  ctx.fillRect(0, 262, 2048, 12);
+
+  // Restrained red and blue colour blocking; no fabricated product claims or
+  // regulatory copy are printed on this illustrative 3D sleeve.
   ctx.fillStyle = "#17449a";
-  ctx.fillRect(0, 274, 2048, 66);
+  ctx.fillRect(0, 0, 2048, 34);
+  ctx.fillStyle = "#ed1728";
+  ctx.fillRect(0, 34, 2048, 18);
+  ctx.fillStyle = "#17449a";
+  ctx.fillRect(0, 276, 2048, 64);
+
   ctx.textAlign = "center";
-  ctx.fillStyle = "#ffffff";
-  ctx.font = "italic 900 138px Arial, sans-serif";
-  ctx.fillText("Nada", 1024, 142);
-  ctx.font = "900 31px Arial, sans-serif";
-  ctx.fillText("MULTIPURPOSE CLEANING SOAP", 1024, 200);
+  ctx.fillStyle = "#17449a";
+  ctx.font = "italic 900 142px Arial, sans-serif";
+  ctx.fillText("Nada", 1024, 190);
+  ctx.fillStyle = "#ed1728";
   ctx.font = "800 27px Arial, sans-serif";
-  ctx.fillText("CLEAN MORE. SPEND LESS.", 1024, 318);
-  ctx.fillStyle = "#f7d947";
-  ctx.beginPath();
-  ctx.arc(1268, 82, 50, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = "#101b35";
-  ctx.font = "900 36px Arial, sans-serif";
-  ctx.fillText("400g", 1268, 95);
+  ctx.fillText("MULTIPURPOSE CLEANING SOAP", 1024, 226);
   ctx.fillStyle = "#ffffff";
-  ctx.font = "700 28px Arial, sans-serif";
-  for (const x of [230, 1818]) {
-    ctx.fillText("GTIN 6156000425221", x, 130);
-    ctx.fillText("NAFDAC A2-104820L", x, 176);
-  }
+  ctx.font = "800 26px Arial, sans-serif";
+  ctx.fillText("CLEAN MORE. SPEND LESS.", 1024, 319);
+
+  ctx.fillStyle = "#ed1728";
+  ctx.beginPath();
+  ctx.arc(1268, 92, 43, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.fillStyle = "#ffffff";
+  ctx.font = "900 29px Arial, sans-serif";
+  ctx.fillText("400g", 1268, 102);
+
   return colorTexture(canvas);
 }
 

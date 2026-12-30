@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     locale: "en_NG",
     siteName: "Nada Nigeria",
     url: siteUrl,
-    images: [{ url: "/nada-social-preview.webp", width: 400, height: 400, alt: "Nada Detergent mascot and Clean More Spend Less brand logo" }]
+    images: [{ url: "/nada-social-preview.webp", alt: "Nada Nigeria — Clean More. Spend Less." }]
   },
   twitter: { card: "summary_large_image", title: "Nada Nigeria", description: "Clean More. Spend Less.", images: ["/nada-social-preview.webp"] },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } }
